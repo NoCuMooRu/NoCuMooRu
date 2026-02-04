@@ -1,4 +1,7 @@
-## Hi there 👋
+<h3> Добро пожаловать ฅ^•ﻌ•^ฅ</h3>
+<p>Обо мне: Хочу в <b>Backend</b>, говорят там интересно.</p>
+<p>Что тут еще обычно пишут? Допишу, наверно, что-то еще когда-нибудь...</p>
+<p>Зачем вы здесь?</p>
 
 <!--
 **NoCuMooRu/NoCuMooRu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
